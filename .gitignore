@@ -1,0 +1,5 @@
+# webhook 地址（含 access_token，等同密钥，勿提交）
+.dingtalk-webhook
+*.log
+__pycache__/
+.DS_Store
